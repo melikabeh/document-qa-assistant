@@ -1,0 +1,58 @@
+[
+    {
+        "name": "report.pdf",
+        "pages": 20,
+        "category": "finance",
+        "author": "Sara",
+        "content": "Python is used for data analysis and scientist.",
+        "word_count": 8
+    },
+    {
+        "name": "contract.pdf",
+        "pages": 15,
+        "author": "omid",
+        "category": "legal",
+        "content": "Data science combines statistics and programming it is useful.",
+        "word_count": 9
+    },
+    {
+        "name": "invoice.pdf",
+        "pages": 30,
+        "author": "omid",
+        "category": "finance",
+        "content": "Machine Learning learns patterns from data is helpful.",
+        "word_count": 8
+    },
+    {
+        "name": "Python Tutorial",
+        "pages": 20,
+        "category": "programming",
+        "author": "John",
+        "content": "SQL in abrevation of Structured Quary Language so learn it Faster.",
+        "word_count": 11
+    },
+    {
+        "name": "Data Science",
+        "pages": 35,
+        "category": "AI",
+        "author": "Sara",
+        "content": "Power BI is good tools for create dashboards That you should know.",
+        "word_count": 12
+    },
+    {
+        "name": "Machine Learning",
+        "pages": 15,
+        "category": "AI",
+        "author": "Alex",
+        "content": "Data Scientist is one of major of statistics and math.",
+        "word_count": 10
+    },
+    {
+        "name": "Power BI",
+        "pages": 150,
+        "category": "Dashboard",
+        "author": "Melika",
+        "content": "BI Developer is my favorite jobs.",
+        "word_count": 6
+    }
+]
